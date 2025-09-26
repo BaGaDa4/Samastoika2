@@ -1,7 +1,11 @@
 Hello from main
 login form
 
+
 client-side validation
 promo banner
 
  e9f8efd (f1: add login block)
+
+client-side validation
+ 868622a (f2: login validation)
