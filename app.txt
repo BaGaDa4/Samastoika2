@@ -1,6 +1,13 @@
 
 Hello from main
+
 footer section
 
 Hello from menu
 
+
+login form
+client-side validation
+clean A
+clean B
+b64b321 (clean: A+B)
