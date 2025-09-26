@@ -1,6 +1,2 @@
 Hello from main
-
 footer section
-
-header section
-
